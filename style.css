@@ -15,14 +15,13 @@ body{
 
 .header{
     width: 100%;
-    height: 8vh;
+    height: auto;
+    padding: 20px 200px;
     position: fixed;
     display: flex;
     justify-content: space-between;
     align-items: center;
     background-color: #1F2937;
-    padding-left: 200px;
-    padding-right: 200px;
     color: #F9FAF8;
     font-size: 26px;
     font-weight: 900;
@@ -43,11 +42,11 @@ body{
 
 .content{
     width: 100%;
-    height: 65vh;
+    height: auto;
+    padding: 170px 200px;
     display: flex;
     flex-direction: row;
     align-items: center;
-    padding: 0 200px;
     background-color: #1F2937;
 }
 .content-info{
@@ -79,12 +78,13 @@ body{
     background-color: #3882F6;
     padding: 6px 28px;
     border-radius: 8px;
+    cursor: pointer;
 }
 
 .information{
     width: 100%;
-    height: 65vh;
-    padding: 0 200px;
+    height: auto;
+    padding: 120px 200px;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -96,12 +96,15 @@ body{
     font-size: 36px;
     font-weight: 900;
     color: #1F2937;
+    text-align: center;
 }
 
 .information-blocks{
     width: auto;
     display: flex;
     align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
     gap: 36px;
 }
 
@@ -124,4 +127,96 @@ body{
     color: grey;
     font-size: 16px;
     font-weight: 550;
+}
+
+.quote{
+    width: 100%;
+    height: auto;
+    padding: 110px 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    justify-content: center;
+    background-color: #E5E7EB;
+    gap: 15px;
+}
+
+.quote-text{
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    font-size: 36px;
+    font-weight: 300; 
+    font-style: italic;
+    color: #1F2937; 
+}
+
+.quote-author{
+    width: 68%;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    font-size: 20px;
+    font-weight: 900; 
+    color: #1F2937; 
+}
+
+.sign{
+    width: 100%;
+    height: auto;
+    padding: 100px 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+.sign-info{
+    width: 85%;
+    height: auto;
+    padding: 40px 100px;
+    background-color: #3882F6;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 8px;
+    flex-shrink: 1;
+    gap: 15px;
+}
+
+.sign-info-content{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.sign-info-text{
+    color: #E5E7EB;
+}
+.sign-button{
+    width: auto;
+    height: auto;
+    padding: 4px 28px;
+    background-color: #3882F6;
+    border: 2px solid white;
+    color: white;
+    font-weight: 600;
+    font-size: 18px;
+    border-radius: 5px;
+    flex-shrink: 0;
+    cursor: pointer;
+}
+
+.footer{
+    width: 100%;
+    height: auto;
+    padding: 40px 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #1F2937;
+    color: #E5E7EB;
+    font-size: 18px;
 }
